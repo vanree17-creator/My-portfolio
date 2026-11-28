@@ -155,6 +155,6 @@ const CONTENT = {
   links: [
     { label: "LinkedIn", url: "https://www.linkedin.com/" },
     { label: "ResearchGate", url: "https://www.researchgate.net/" },
-    { label: "GitHub", url: "https://github.com/vanree17-creator/My-portfolio" },
+    { label: "GitHub", url: "https://github.com/vanree17-creator/My-portfolio/tree/main1" },
   ],
 };
